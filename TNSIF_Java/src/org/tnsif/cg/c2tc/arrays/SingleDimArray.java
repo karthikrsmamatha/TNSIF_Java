@@ -1,0 +1,13 @@
+package org.tnsif.cg.c2tc.arrays;
+
+public class SingleDimArray {
+
+	public static void main(String[] args) {
+		int [] singlearray= {1,2,3,4,5};
+		for (int i:singlearray)
+		{
+			System.out.println(i);
+		}
+	}
+
+}
