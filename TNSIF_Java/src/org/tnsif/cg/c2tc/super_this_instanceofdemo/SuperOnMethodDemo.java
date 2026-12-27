@@ -1,4 +1,4 @@
-package org.tnsif.cg.c2tc.super_this_instanceofDemo;
+package org.tnsif.cg.c2tc.super_this_instanceofdemo;
 
 class Patient1 //parent class
 {
